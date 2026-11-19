@@ -1,0 +1,84 @@
+:root {
+  --text: #111;
+  --muted: #555;
+  --line: #ddd;
+  --link: #1a4fa0;
+  --bg: #fff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #e8e8e8;
+    --muted: #a0a0a0;
+    --line: #333;
+    --link: #8ab4f8;
+    --bg: #111;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { font-size: 17px; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 4rem;
+}
+
+h1 { font-size: 1.75rem; font-weight: normal; margin: 0 0 0.25rem; }
+h2 {
+  font-size: 0.8rem;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.35rem;
+  margin: 2.75rem 0 1rem;
+}
+h3 { font-size: 1.05rem; margin: 1.5rem 0 0.15rem; }
+
+p { margin: 0 0 0.75rem; }
+
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+header p { color: var(--muted); }
+.links { display: flex; flex-wrap: wrap; gap: 0.35rem 1.25rem; }
+
+.meta, .note { color: var(--muted); font-size: 0.9rem; }
+
+table { width: 100%; border-collapse: collapse; margin: 0.5rem 0 0.75rem; font-size: 0.95rem; }
+td { padding: 0.35rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+td:first-child { color: var(--muted); width: 55%; padding-right: 1rem; }
+
+ol { padding-left: 1.25rem; margin: 0; }
+li { margin-bottom: 0.6rem; }
+
+dl { display: grid; grid-template-columns: 9rem 1fr; gap: 0.5rem 1rem; margin: 0; }
+dt { color: var(--muted); font-size: 0.9rem; padding-top: 0.1rem; }
+dd { margin: 0; }
+
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+
+@media (max-width: 34rem) {
+  dl { grid-template-columns: 1fr; gap: 0 0; }
+  dd { margin-bottom: 0.75rem; }
+  td:first-child { width: 50%; }
+}
+
+@media print {
+  body { font-size: 11pt; }
+  main { padding: 0; }
+  a { color: inherit; }
+}

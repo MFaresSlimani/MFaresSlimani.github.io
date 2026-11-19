@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohamed Fares Slimani, research</title>
+  <meta name="description" content="Research page of Mohamed Fares Slimani, PhD candidate in AI for medical image analysis at the University of Boumerdès.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="research.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Mohamed Fares Slimani</h1>
+      <p>PhD candidate, AI for medical image analysis. LIMOSE Laboratory, Université M'Hamed Bougara de Boumerdès, Algeria.</p>
+      <p class="links">
+        <a href="mailto:faresslimani0@gmail.com">faresslimani0@gmail.com</a>
+        <a href="Mohamed_El_Fares_Slimani_Research_CV.pdf">CV (PDF)</a>
+        <a href="https://github.com/MFaresSlimani">GitHub</a>
+        <a href="https://orcid.org/0009-0005-8714-8271">ORCID</a>
+        <a href="https://linkedin.com/in/faresslimani01">LinkedIn</a>
+      </p>
+    </header>
+
+    <section>
+      <h2>Research interests</h2>
+      <p>Retinal vessel segmentation. Reliability of medical image analysis over time: measuring change between visits, estimating when a model's output should not be trusted, and deferring to clinicians with a stated reason.</p>
+    </section>
+
+    <section>
+      <h2>Current work</h2>
+      <h3>Uncertainty-aware agent for longitudinal retinal analysis</h3>
+      <p class="meta">November 2026, ongoing. <a href="https://github.com/MFaresSlimani/imaging-agent">Code</a> · <a href="https://github.com/MFaresSlimani/imaging-agent/blob/main/docs/REPORT.md">Report</a></p>
+      <p>A tool-based agent segments two visits of the same eye, aligns them, measures vessel change, and defers when its own result is unreliable. Every decision is logged.</p>
+      <table>
+        <tbody>
+          <tr><td>Segmentation model</td><td>U-Net, ResNet-34 encoder, CHASE_DB1</td></tr>
+          <tr><td>Test Dice</td><td>0.820</td></tr>
+          <tr><td>Uncertainty vs error (Spearman)</td><td>0.96</td></tr>
+          <tr><td>Unusable segmentations caught</td><td>12 / 12, no false deferrals</td></tr>
+          <tr><td>Simulated vessel loss detected</td><td>8 / 8</td></tr>
+          <tr><td>Poor-quality scans deferred</td><td>8 / 8</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Follow-up visits and degradations are simulated. Results come from 8 test eyes. See the report for limitations.</p>
+
+      <h3>Comparative study of U-Net variants</h3>
+      <p class="meta">PhD, 2025 to 2026</p>
+      <p>U-Net, Attention U-Net and U-Net++ (ResNet-34 encoders) against FR-UNet on CHASE_DB1. FR-UNet raised F1 from 0.7527 to 0.8151 and sensitivity from 0.7569 to 0.8798.</p>
+    </section>
+
+    <section>
+      <h2>Publications</h2>
+      <ol>
+        <li><strong>M. F. Slimani</strong>, S. Ishak Boushaki, N. Rahmoune. Advancing Retinal Vessel Segmentation: A Comparative Study of U-Net Variants and FR-UNet. <em>A2I-26, 3rd National Conference on Applications of Artificial Intelligence</em>, Boumerdès, April 2026.</li>
+        <li><strong>M. F. Slimani</strong>, S. Ishak Boushaki, N. Rahmoune. Retinal Vessels Segmentation using Deep Learning. <em>LIMOSE Regular Workshops 2025 (LRW'25)</em>, chapter 6, pp. 27-30, SARAHMED Éditions, 2026.</li>
+        <li>3D Avatar for Algerian Sign Language. <em>Nafath</em>, Qatar, December 2024. <a href="https://doi.org/10.54455/mcn2804">DOI 10.54455/mcn2804</a></li>
+        <li>3DZSignDB, a 3D Algerian Sign Language gesture dataset. Zenodo, March 2025. <a href="https://doi.org/10.5281/zenodo.15020376">DOI 10.5281/zenodo.15020376</a></li>
+        <li>CNN-Mamba hybrid architectures for retinal vessel segmentation: a brief review. In preparation.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <dl>
+        <dt>2025 to present</dt><dd>PhD in Computer Science (AI), Université M'Hamed Bougara de Boumerdès. Supervisor: Mrs. Saida Ishak Boushaki.</dd>
+        <dt>2022 to 2024</dt><dd>MSc in Systems Engineering, Web Technologies, Université Yahia Farès de Médéa.</dd>
+        <dt>2019 to 2022</dt><dd>BSc in Computer Science, Université Yahia Farès de Médéa.</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Teaching</h2>
+      <dl>
+        <dt>2024 to present</dt><dd>Adjunct instructor, Universities of Médéa and Boumerdès. Operating Systems (C++, Linux), Human-Machine Interaction, Data Mining.</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Industry</h2>
+      <dl>
+        <dt>2025 to present</dt><dd>Mobile engineer, ICOSNET SPA, Algiers. Flutter apps and Django backends in production.</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Skills and languages</h2>
+      <p>Python, PyTorch, segmentation-models-pytorch, scikit-learn, OpenCV, scikit-image, C++, Git, Linux.</p>
+      <p>Arabic (native), English (fluent), German (B2, ECL), French (B2).</p>
+    </section>
+
+    <footer>
+      <p><a href="../">Main site</a> · Last updated November 2026</p>
+    </footer>
+  </main>
+</body>
+</html>
