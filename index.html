@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="home.css?v=3">
+  <link rel="stylesheet" href="home.css?v=4">
 </head>
 <body>
   <div class="wall" aria-hidden="true">
@@ -74,6 +74,14 @@
       <button class="app-icon" type="button" data-open="zakat">
         <span class="app-icon__tile tile--zakat"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="22" cy="25" r="13" fill="#F3DFA8"/><circle cx="29" cy="20" r="11" fill="#0F4D3A"/><circle cx="35" cy="31" r="2" fill="#F3DFA8"/></svg></span>
         <span class="app-icon__label">Zakat</span>
+      </button>
+      <button class="app-icon" type="button" data-open="ma-tayassar">
+        <span class="app-icon__tile tile--tayassar"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="13" width="22" height="22" rx="1.5" fill="none" stroke="#EAD8A0" stroke-width="2.6"/><rect x="13" y="13" width="22" height="22" rx="1.5" fill="none" stroke="#EAD8A0" stroke-width="2.6" transform="rotate(45 24 24)"/><circle cx="24" cy="24" r="4" fill="#EAD8A0"/></svg></span>
+        <span class="app-icon__label">Ma Tayassar</span>
+      </button>
+      <button class="app-icon" type="button" data-open="retina-lens">
+        <span class="app-icon__tile tile--retina"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16" fill="#E8622A"/><circle cx="29" cy="22" r="4" fill="#FFD75E"/><path d="M29 22c-2-5-6-8-11-9M29 22c-3 6-7 10-13 12M29 22c1-5 3-7 5-9M29 22c1 6 2 9 4 13M20 31c-1-3-3-5-6-6" fill="none" stroke="#4FD3E6" stroke-width="2.2" stroke-linecap="round"/></svg></span>
+        <span class="app-icon__label">Retina Lens</span>
       </button>
       <button class="app-icon" type="button" data-open="sign">
         <span class="app-icon__tile tile--sign"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M19 36V18a2.5 2.5 0 0 1 5 0v10V13a2.5 2.5 0 0 1 5 0v15V16a2.5 2.5 0 0 1 5 0v14c0 6-4 9-9 9h-2c-3 0-5-1-7-4l-5-7a2.5 2.5 0 0 1 4-3l4 4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
@@ -334,6 +342,30 @@
     </div>
   </dialog>
 
+  <dialog class="app app--tayassar" id="app-ma-tayassar" aria-labelledby="t-tayassar">
+    <header class="app__bar"><button class="app__back" type="button" data-close aria-label="Close Ma Tayassar"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><h2 id="t-tayassar">Ma Tayassar</h2></header>
+    <div class="app__body">
+      <p class="lead">Memorize the Quran by listening, on a schedule you choose. At session time the app plays your passage as many times as you set, then shows its tafsir and one practical action. The idea came from my mother.</p>
+      <p>Hafs and Warsh, a choice of reciters, and spaced revision of the passages you already know. A small Kotlin layer handles the alarms and the audio, so sessions don’t depend on the app being open.</p>
+      <p class="facts">Flutter, Riverpod, go_router and drift, with Kotlin and Media3 on Android. 299 Dart tests and 87 Kotlin tests. In testing, not on the Play Store yet.</p>
+    </div>
+  </dialog>
+
+  <dialog class="app app--retina" id="app-retina-lens" aria-labelledby="t-retina">
+    <header class="app__bar"><button class="app__back" type="button" data-close aria-label="Close Retina Lens"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><h2 id="t-retina">Retina Lens</h2></header>
+    <div class="app__body">
+      <p class="lead">Retinal vessel segmentation that runs entirely on the phone. Pick a fundus photo and get a vessel map and a vessel density score in about two seconds. Nothing is uploaded.</p>
+      <div class="shots">
+        <img src="assets/shots/retina-result.webp" alt="Vessel map with a density of 8.1%" loading="lazy">
+        <img src="assets/shots/retina-result-13r.webp" alt="Vessel map with a density of 9.0%" loading="lazy">
+        <img src="assets/shots/retina-home.webp" alt="Encrypted history of analyses" loading="lazy">
+        <img src="assets/shots/retina-settings-de.webp" alt="Settings in German" loading="lazy">
+      </div>
+      <p class="facts">Flutter, Riverpod and a 49 MB TFLite U-Net I trained in PyTorch. Dice 0.833 on the phone pipeline, 0.836 in PyTorch, on a CHASE_DB1 test image. For research and education, not diagnosis.</p>
+      <p class="links"><a href="https://github.com/MFaresSlimani/retina_lens">See the source</a> <a href="https://github.com/MFaresSlimani/retina_lens/releases/latest">Download the APK</a></p>
+    </div>
+  </dialog>
+
   <dialog class="app" id="app-sign" aria-labelledby="t-sign">
     <header class="app__bar"><button class="app__back" type="button" data-close aria-label="Close Sign avatar"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><h2 id="t-sign">Sign avatar</h2></header>
     <div class="app__body">
@@ -380,6 +412,21 @@
             <p class="muted">Flutter, GetX and Supabase</p>
             <p class="links"><a href="work/optica.html">Read the case study</a></p>
           </div>
+        </li>
+        <li class="proj proj--feature" data-tags="mobile research">
+          <img src="assets/shots/retina-result.webp" alt="Retina Lens vessel map" loading="lazy" width="540" height="1158">
+          <div>
+            <h3>Retina Lens</h3>
+            <p>Retinal vessel segmentation on the phone, fully offline: a vessel map and density score in about two seconds, with an encrypted history. Accuracy stays within 0.003 Dice of the PyTorch pipeline on the test image.</p>
+            <p class="muted">Flutter, Riverpod and TFLite, Android</p>
+            <p class="links"><button class="linkish" type="button" data-open="retina-lens">Open the app page</button> <a href="https://github.com/MFaresSlimani/retina_lens">See the repository</a></p>
+          </div>
+        </li>
+        <li class="proj" data-tags="mobile">
+          <h3>Ma Tayassar <span lang="ar">ما تيسر</span></h3>
+          <p>Quran memorization by scheduled listening: your passage plays on repeat at the times you set, followed by its tafsir and one practical action. Hafs and Warsh, with spaced revision.</p>
+          <p class="muted">Flutter, Riverpod, drift and Kotlin, Android, in testing</p>
+          <p class="links"><button class="linkish" type="button" data-open="ma-tayassar">Open the app page</button></p>
         </li>
         <li class="proj" data-tags="mobile">
           <h3>Rezervitoo</h3>
