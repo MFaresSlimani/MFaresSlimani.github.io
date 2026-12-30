@@ -456,3 +456,15 @@ b { font-weight: 600; }
 }
 
 .job__note { margin-top: 8px; font: italic 400 15.5px/1.4 var(--serif); color: var(--muted); }
+
+/* ============ 04 ma tayassar ============ */
+.case--tayassar { --c-bg: #F4EEE2; --c-ink: #13241F; --c-muted: #5C6A64; --c-line: #E3D8C2; --c-accent: #0F5C4D; --c-soft: #EAE1CE; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .case--tayassar { --c-bg: #0A2621; --c-ink: #F6F1E7; --c-muted: #A9C2B9; --c-line: #1D443B; --c-accent: #E2C27A; --c-soft: #0F3D34; } }
+:root[data-theme="dark"] .case--tayassar { --c-bg: #0A2621; --c-ink: #F6F1E7; --c-muted: #A9C2B9; --c-line: #1D443B; --c-accent: #E2C27A; --c-soft: #0F3D34; }
+.case--tayassar .case__title { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.t-ar { font: 700 clamp(52px, 8vw, 104px)/1.5 "Amiri", serif; margin-bottom: -0.25em; color: var(--c-accent); }
+.t-en { font: italic 400 clamp(26px, 3vw, 38px)/1 var(--serif); }
+.t-note { grid-column: 1 / -1; font-size: 14.5px; color: var(--c-muted); max-width: 70ch; }
+.t-help h3 { font: 400 26px/1.2 var(--serif); margin-bottom: 8px; }
+.t-help p { max-width: 60ch; }
+.t-help p + h3 { margin-top: 26px; }

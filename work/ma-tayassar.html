@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ma Tayassar ما تيسر · Fares Slimani</title>
+  <meta name="description" content="Android app for memorizing the Quran by scheduled listening, in Warsh and Hafs. Free, no ads. Download the APK.">
+  <meta property="og:title" content="Ma Tayassar ما تيسر · Fares Slimani">
+  <meta property="og:description" content="Android app for memorizing the Quran by scheduled listening, in Warsh and Hafs. Free, no ads. Download the APK.">
+  <meta property="og:image" content="https://mfaresslimani.github.io/assets/shots/tayassar-cover.jpg">
+  <meta property="og:url" content="https://mfaresslimani.github.io/work/ma-tayassar.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#F4F1EA">
+  <link rel="icon" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;600&family=Amiri:wght@400;700&family=Alfa+Slab+One&family=Bebas+Neue&family=Kaushan+Script&family=Manrope:wght@500;700;800&display=swap">
+  <link rel="stylesheet" href="../styles.css?v=5">
+  <script>try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body class="page-case">
+
+<header class="top">
+  <a class="top__name" href=".././">Fares Slimani</a>
+  <nav class="top__nav" id="nav" aria-label="Main">
+    <a href="../#about">About</a>
+    <a href="../#experience">Experience</a>
+    <a href="../#research">Research</a>
+    <a href="../#skills">Skills</a>
+    <a href="../work/" aria-current="page" class="is-active">Work</a>
+    <a href="../#contact">Contact</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>
+  </button>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+</header>
+
+<main>
+  <section class="case case--tayassar" id="ma-tayassar" aria-labelledby="tayassar-title">
+    <div class="wrap">
+      <header class="case__head">
+        <p class="case__n mono"><a href="../#projects">← All work</a></p>
+        <h2 class="case__title" id="tayassar-title"><span class="t-ar" lang="ar" dir="rtl">ما تيسر</span><span class="t-en">Ma Tayassar</span></h2>
+        <p class="case__lede">
+          Memorize the Quran by listening, on a schedule you choose.
+          Hear a passage on repeat, read its tafsir, then act on it.
+          The idea came from my mother.
+        </p>
+        <dl class="facts mono">
+          <div><dt>Role</dt><dd>Design, code, releases</dd></div>
+          <div><dt>Stack</dt><dd>Flutter · Riverpod · drift · Kotlin · Media3</dd></div>
+          <div><dt>Language</dt><dd>Arabic</dd></div>
+          <div><dt>Quality</dt><dd>393 Dart tests · 101 Kotlin tests</dd></div>
+        </dl>
+        <p class="case__links">
+          <a class="btn" href="https://github.com/MFaresSlimani/ma-tayassar/releases/latest/download/ma-tayassar.apk">Download for Android</a>
+          <a class="link" href="https://github.com/MFaresSlimani/ma-tayassar">Screenshots and releases →</a>
+        </p>
+        <p class="t-note">Free, no ads, no account. Android 8 or newer, about 61 MB. It isn’t on the Play Store yet, so Android will ask you to allow the install.</p>
+      </header>
+
+      <div class="scrolly">
+        <div class="phone" aria-hidden="true"><div class="phone__screen"></div></div>
+        <div class="steps">
+          <article class="step">
+            <img class="step__shot" src="../assets/shots/tayassar-home.webp" alt="Home screen with a countdown to the next session" loading="lazy" width="585" height="1266">
+            <p class="step__n mono">Memorize</p>
+            <h3>Pick a passage and the times</h3>
+            <p>The app plays your passage as many times as you set, at the hours you set. A small Kotlin layer owns the alarms and the audio, so a session doesn’t depend on the app being open.</p>
+          </article>
+          <article class="step">
+            <img class="step__shot" src="../assets/shots/tayassar-player.webp" alt="Player on repetition 2 of 5" loading="lazy" width="585" height="1266">
+            <p class="step__n mono">Listen</p>
+            <h3>Repetition does the work</h3>
+            <p>Follow each ayah as it plays, change the speed, or loop a single ayah. Warsh and Hafs, with a choice of reciters.</p>
+          </article>
+          <article class="step">
+            <img class="step__shot" src="../assets/shots/tayassar-understand.webp" alt="Tafsir of Surah Al-Mulk, ayah by ayah" loading="lazy" width="585" height="1266">
+            <p class="step__n mono">Understand</p>
+            <h3>Then read what it means</h3>
+            <p>Al-Tafsir al-Muyassar, ayah by ayah, followed by one small challenge to act on that day.</p>
+          </article>
+          <article class="step">
+            <img class="step__shot" src="../assets/shots/tayassar-recall.webp" alt="Recall test with hidden words" loading="lazy" width="585" height="1266">
+            <p class="step__n mono">Remember</p>
+            <h3>Test yourself with hidden words</h3>
+            <p>Hide one word in three, one in two, or all of them. How well you did decides when the passage comes back for revision.</p>
+          </article>
+          <article class="step">
+            <img class="step__shot" src="../assets/shots/tayassar-mushaf.webp" alt="Mushaf page of Surah Ya-Sin in Warsh" loading="lazy" width="585" height="1266">
+            <p class="step__n mono">Mushaf</p>
+            <h3>The whole mushaf, in both riwayat</h3>
+            <p>Warsh and Hafs number their ayat differently, so the app maps between the two for the audio, the tafsir and your place in the text.</p>
+          </article>
+          <article class="step">
+            <img class="step__shot" src="../assets/shots/tayassar-calendar.webp" alt="Calendar of days with sessions" loading="lazy" width="585" height="1266">
+            <p class="step__n mono">Keep going</p>
+            <h3>A calendar of your days</h3>
+            <p>The more you repeat in a day, the deeper its colour.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="demo t-help">
+        <h3>Found a mistake?</h3>
+        <p>Please write to <a href="mailto:fares.slimani.dev@gmail.com?subject=Ma%20Tayassar">fares.slimani.dev@gmail.com</a>, above all for anything in the Quran text or the tafsir.</p>
+        <h3>Help the app</h3>
+        <p>Make duaa for me and my parents, send it to your friends, and talk about it.</p>
+      </div>
+    </div>
+  </section>
+
+  <nav class="next wrap" aria-label="More work">
+    <a href="../#projects">← All work</a>
+    <a href="zakat.html">Next: Muslim Zakat →</a>
+  </nav>
+</main>
+
+<footer class="foot wrap mono">
+  <span>© 2026 Mohamed Fares Slimani</span>
+  <span><a href="https://github.com/MFaresSlimani/MFaresSlimani.github.io">Plain HTML, CSS and JS</a> · no tracking</span>
+</footer>
+
+<script src="../script.js?v=4"></script>
+</body>
+</html>
