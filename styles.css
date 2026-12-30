@@ -465,6 +465,14 @@ b { font-weight: 600; }
 .t-ar { font: 700 clamp(52px, 8vw, 104px)/1.5 "Amiri", serif; margin-bottom: -0.25em; color: var(--c-accent); }
 .t-en { font: italic 400 clamp(26px, 3vw, 38px)/1 var(--serif); }
 .t-note { grid-column: 1 / -1; font-size: 14.5px; color: var(--c-muted); max-width: 70ch; }
+.t-install { grid-column: 1 / -1; border-block: 1px solid var(--c-line); font-size: 15.5px; }
+.t-install summary { padding: 14px 0; cursor: pointer; font-weight: 600; color: var(--c-accent); }
+.t-install [lang="ar"] { font-family: "IBM Plex Sans Arabic", var(--sans); line-height: 1.9; }
+.t-install summary [lang="ar"] { margin-left: 10px; }
+.t-install__cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 12px 48px; padding-bottom: 18px; }
+.t-install ol { margin: 0 0 14px; padding-inline-start: 1.4em; }
+.t-install li + li { margin-top: 6px; }
+.t-install p { margin: 0 0 12px; max-width: 60ch; }
 .t-help h3 { font: 400 26px/1.2 var(--serif); margin-bottom: 8px; }
 .t-help p { max-width: 60ch; }
 .t-help p + h3 { margin-top: 26px; }
